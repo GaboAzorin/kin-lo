@@ -1,6 +1,6 @@
 {
   "metodo": "pooled MLE hipergeometrico sobre ganadores k=10..13 (KINO)",
-  "n_sorteos": 101,
+  "n_sorteos": 102,
   "sorteos": [
     {
       "sorteo": 3216,
@@ -809,6 +809,14 @@
       "error_estandar": 1671,
       "error_pct": 0.67,
       "ganadores_usados": 21996
+    },
+    {
+      "sorteo": 3317,
+      "fecha": "2026-12-11",
+      "cartones_estimados": 229277,
+      "error_estandar": 1607,
+      "error_pct": 0.7,
+      "ganadores_usados": 20346
     }
   ]
 }
