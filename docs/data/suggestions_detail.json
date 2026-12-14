@@ -37607,6 +37607,1483 @@
   "kino": {
     "sorteos": [
       {
+        "sorteo": 3318,
+        "fecha": "2026-12-13",
+        "resultado": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          10,
+          12,
+          14,
+          16,
+          19,
+          21,
+          23,
+          24,
+          25
+        ],
+        "rank_resultado": 511311,
+        "best": {
+          "aciertos": 12,
+          "rango": "100"
+        },
+        "rangos": {
+          "50": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  8,
+                  10,
+                  12,
+                  15,
+                  18,
+                  19,
+                  21,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 461003,
+                "diff_rank": 50308
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  8,
+                  12,
+                  14,
+                  15,
+                  16,
+                  19,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 141681,
+                "diff_rank": 369630
+              },
+              {
+                "combo": [
+                  1,
+                  3,
+                  5,
+                  7,
+                  8,
+                  10,
+                  12,
+                  13,
+                  14,
+                  16,
+                  17,
+                  21,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 1813736,
+                "diff_rank": -1302425
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "aciertos": 9,
+                "rank_combo": 1221797,
+                "diff_rank": -710486
+              },
+              {
+                "combo": [
+                  3,
+                  4,
+                  6,
+                  7,
+                  8,
+                  9,
+                  13,
+                  17,
+                  18,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24
+                ],
+                "aciertos": 5,
+                "rank_combo": 3820525,
+                "diff_rank": -3309214
+              },
+              {
+                "combo": [
+                  3,
+                  4,
+                  6,
+                  9,
+                  11,
+                  12,
+                  14,
+                  15,
+                  16,
+                  17,
+                  19,
+                  20,
+                  22,
+                  25
+                ],
+                "aciertos": 6,
+                "rank_combo": 3877215,
+                "diff_rank": -3365904
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 60500,
+              "cartones": 500,
+              "premiados": 43,
+              "por_categoria": [
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 7,
+                  "premio_unit": 3500,
+                  "subtotal": 24500
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 36,
+                  "premio_unit": 1000,
+                  "subtotal": 36000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -439500,
+              "roi": 12.1
+            }
+          },
+          "100": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  3,
+                  5,
+                  8,
+                  10,
+                  12,
+                  13,
+                  14,
+                  16,
+                  17,
+                  19,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 12,
+                "rank_combo": 1855680,
+                "diff_rank": -1344369
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  8,
+                  9,
+                  10,
+                  14,
+                  16,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 12,
+                "rank_combo": 449510,
+                "diff_rank": 61801
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  8,
+                  12,
+                  14,
+                  15,
+                  19,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 2562378,
+                "diff_rank": -2051067
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  11,
+                  12,
+                  14,
+                  16,
+                  19,
+                  20,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 9,
+                "rank_combo": 4158226,
+                "diff_rank": -3646915
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  6,
+                  8,
+                  9,
+                  12,
+                  13,
+                  15,
+                  17,
+                  18,
+                  21,
+                  22,
+                  24
+                ],
+                "aciertos": 7,
+                "rank_combo": 596574,
+                "diff_rank": -85263
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  6,
+                  7,
+                  10,
+                  11,
+                  13,
+                  14,
+                  15,
+                  16,
+                  18,
+                  19,
+                  21,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 1263639,
+                "diff_rank": -752328
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 89000,
+              "cartones": 500,
+              "premiados": 51,
+              "por_categoria": [
+                {
+                  "aciertos": 12,
+                  "comodin": false,
+                  "cartones": 2,
+                  "premio_unit": 10000,
+                  "subtotal": 20000
+                },
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 8,
+                  "premio_unit": 3500,
+                  "subtotal": 28000
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 41,
+                  "premio_unit": 1000,
+                  "subtotal": 41000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -411000,
+              "roi": 17.8
+            }
+          },
+          "250": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  8,
+                  10,
+                  11,
+                  12,
+                  14,
+                  17,
+                  19,
+                  20,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 507757,
+                "diff_rank": 3554
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  7,
+                  8,
+                  10,
+                  11,
+                  14,
+                  16,
+                  19,
+                  21,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 274174,
+                "diff_rank": 237137
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  8,
+                  10,
+                  11,
+                  14,
+                  16,
+                  17,
+                  18,
+                  19,
+                  21,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 509484,
+                "diff_rank": 1827
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  4,
+                  6,
+                  7,
+                  10,
+                  11,
+                  14,
+                  15,
+                  16,
+                  17,
+                  19,
+                  24,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 930044,
+                "diff_rank": -418733
+              },
+              {
+                "combo": [
+                  1,
+                  3,
+                  6,
+                  8,
+                  9,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  18,
+                  21,
+                  22,
+                  23
+                ],
+                "aciertos": 8,
+                "rank_combo": 1926032,
+                "diff_rank": -1414721
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  10,
+                  12,
+                  13,
+                  14,
+                  17,
+                  20,
+                  22,
+                  23,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 2580913,
+                "diff_rank": -2069602
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 66500,
+              "cartones": 500,
+              "premiados": 44,
+              "por_categoria": [
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 9,
+                  "premio_unit": 3500,
+                  "subtotal": 31500
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 35,
+                  "premio_unit": 1000,
+                  "subtotal": 35000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -433500,
+              "roi": 13.3
+            }
+          },
+          "500": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  3,
+                  8,
+                  9,
+                  10,
+                  12,
+                  14,
+                  16,
+                  17,
+                  19,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 12,
+                "rank_combo": 1984214,
+                "diff_rank": -1472903
+              },
+              {
+                "combo": [
+                  3,
+                  4,
+                  5,
+                  7,
+                  10,
+                  11,
+                  12,
+                  14,
+                  16,
+                  19,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 3769633,
+                "diff_rank": -3258322
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  8,
+                  9,
+                  10,
+                  12,
+                  13,
+                  15,
+                  16,
+                  19,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 1198289,
+                "diff_rank": -686978
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  7,
+                  9,
+                  13,
+                  14,
+                  17,
+                  18,
+                  19,
+                  20,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 7,
+                "rank_combo": 665188,
+                "diff_rank": -153877
+              },
+              {
+                "combo": [
+                  4,
+                  5,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  14,
+                  15,
+                  16,
+                  19,
+                  21,
+                  23,
+                  24
+                ],
+                "aciertos": 10,
+                "rank_combo": 4246065,
+                "diff_rank": -3734754
+              },
+              {
+                "combo": [
+                  2,
+                  5,
+                  6,
+                  7,
+                  10,
+                  11,
+                  15,
+                  16,
+                  18,
+                  19,
+                  20,
+                  22,
+                  23,
+                  25
+                ],
+                "aciertos": 7,
+                "rank_combo": 3475372,
+                "diff_rank": -2964061
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 70000,
+              "cartones": 500,
+              "premiados": 46,
+              "por_categoria": [
+                {
+                  "aciertos": 12,
+                  "comodin": false,
+                  "cartones": 1,
+                  "premio_unit": 10000,
+                  "subtotal": 10000
+                },
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 6,
+                  "premio_unit": 3500,
+                  "subtotal": 21000
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 39,
+                  "premio_unit": 1000,
+                  "subtotal": 39000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -430000,
+              "roi": 14.0
+            }
+          },
+          "1000": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  8,
+                  10,
+                  12,
+                  13,
+                  14,
+                  19,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 459851,
+                "diff_rank": 51460
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  7,
+                  8,
+                  10,
+                  12,
+                  13,
+                  14,
+                  16,
+                  19,
+                  20,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 3107212,
+                "diff_rank": -2595901
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  8,
+                  9,
+                  12,
+                  14,
+                  16,
+                  17,
+                  19,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 128386,
+                "diff_rank": 382925
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  6,
+                  7,
+                  8,
+                  9,
+                  13,
+                  14,
+                  15,
+                  20,
+                  22,
+                  23,
+                  24
+                ],
+                "aciertos": 7,
+                "rank_combo": 547398,
+                "diff_rank": -36087
+              },
+              {
+                "combo": [
+                  1,
+                  4,
+                  5,
+                  6,
+                  10,
+                  11,
+                  12,
+                  15,
+                  16,
+                  17,
+                  19,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 2084534,
+                "diff_rank": -1573223
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  7,
+                  10,
+                  13,
+                  14,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ],
+                "aciertos": 8,
+                "rank_combo": 2631103,
+                "diff_rank": -2119792
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 68500,
+              "cartones": 500,
+              "premiados": 46,
+              "por_categoria": [
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 9,
+                  "premio_unit": 3500,
+                  "subtotal": 31500
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 37,
+                  "premio_unit": 1000,
+                  "subtotal": 37000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -431500,
+              "roi": 13.7
+            }
+          },
+          "all": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  3,
+                  4,
+                  5,
+                  8,
+                  10,
+                  12,
+                  14,
+                  16,
+                  19,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 12,
+                "rank_combo": 1510674,
+                "diff_rank": -999363
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  8,
+                  10,
+                  12,
+                  13,
+                  16,
+                  17,
+                  18,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 1209433,
+                "diff_rank": -698122
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  7,
+                  8,
+                  10,
+                  15,
+                  16,
+                  19,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 278002,
+                "diff_rank": 233309
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  8,
+                  9,
+                  13,
+                  14,
+                  15,
+                  16,
+                  18,
+                  19,
+                  20,
+                  24,
+                  25
+                ],
+                "aciertos": 9,
+                "rank_combo": 1205089,
+                "diff_rank": -693778
+              },
+              {
+                "combo": [
+                  3,
+                  4,
+                  6,
+                  8,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  17,
+                  21,
+                  22,
+                  23,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 3863771,
+                "diff_rank": -3352460
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  4,
+                  6,
+                  7,
+                  9,
+                  11,
+                  15,
+                  16,
+                  17,
+                  19,
+                  20,
+                  21,
+                  22
+                ],
+                "aciertos": 5,
+                "rank_combo": 2714783,
+                "diff_rank": -2203472
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 90000,
+              "cartones": 500,
+              "premiados": 51,
+              "por_categoria": [
+                {
+                  "aciertos": 12,
+                  "comodin": false,
+                  "cartones": 1,
+                  "premio_unit": 10000,
+                  "subtotal": 10000
+                },
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 12,
+                  "premio_unit": 3500,
+                  "subtotal": 42000
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 38,
+                  "premio_unit": 1000,
+                  "subtotal": 38000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -410000,
+              "roi": 18.0
+            }
+          },
+          "all_sub": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  8,
+                  10,
+                  14,
+                  15,
+                  16,
+                  19,
+                  20,
+                  23,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 136522,
+                "diff_rank": 374789
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  7,
+                  8,
+                  10,
+                  12,
+                  14,
+                  15,
+                  16,
+                  19,
+                  21,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 1317043,
+                "diff_rank": -805732
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  8,
+                  10,
+                  12,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  21,
+                  23,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 1209548,
+                "diff_rank": -698237
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  2,
+                  6,
+                  7,
+                  9,
+                  11,
+                  13,
+                  14,
+                  16,
+                  17,
+                  18,
+                  19,
+                  21,
+                  22,
+                  23
+                ],
+                "aciertos": 6,
+                "rank_combo": 3588651,
+                "diff_rank": -3077340
+              },
+              {
+                "combo": [
+                  1,
+                  5,
+                  6,
+                  8,
+                  10,
+                  11,
+                  12,
+                  13,
+                  15,
+                  16,
+                  20,
+                  21,
+                  24,
+                  25
+                ],
+                "aciertos": 9,
+                "rank_combo": 2348431,
+                "diff_rank": -1837120
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  9,
+                  12,
+                  17,
+                  18,
+                  19,
+                  20,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 8,
+                "rank_combo": 155206,
+                "diff_rank": 356105
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 50000,
+              "cartones": 500,
+              "premiados": 35,
+              "por_categoria": [
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 6,
+                  "premio_unit": 3500,
+                  "subtotal": 21000
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 29,
+                  "premio_unit": 1000,
+                  "subtotal": 29000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -450000,
+              "roi": 10.0
+            }
+          },
+          "dia": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  4,
+                  5,
+                  8,
+                  10,
+                  12,
+                  13,
+                  14,
+                  16,
+                  21,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 12,
+                "rank_combo": 863067,
+                "diff_rank": -351756
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  5,
+                  6,
+                  8,
+                  9,
+                  10,
+                  12,
+                  14,
+                  16,
+                  19,
+                  22,
+                  23,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 1110882,
+                "diff_rank": -599571
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  9,
+                  10,
+                  12,
+                  15,
+                  16,
+                  19,
+                  21,
+                  23,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 148012,
+                "diff_rank": 363299
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  4,
+                  7,
+                  8,
+                  9,
+                  10,
+                  12,
+                  13,
+                  15,
+                  16,
+                  17,
+                  20,
+                  25
+                ],
+                "aciertos": 7,
+                "rank_combo": 985917,
+                "diff_rank": -474606
+              },
+              {
+                "combo": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  8,
+                  11,
+                  14,
+                  15,
+                  18,
+                  20,
+                  21,
+                  22,
+                  24,
+                  25
+                ],
+                "aciertos": 7,
+                "rank_combo": 3710843,
+                "diff_rank": -3199532
+              },
+              {
+                "combo": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  10,
+                  13,
+                  16,
+                  17,
+                  18,
+                  19,
+                  21,
+                  22
+                ],
+                "aciertos": 7,
+                "rank_combo": 2532471,
+                "diff_rank": -2021160
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 83500,
+              "cartones": 500,
+              "premiados": 57,
+              "por_categoria": [
+                {
+                  "aciertos": 12,
+                  "comodin": false,
+                  "cartones": 1,
+                  "premio_unit": 10000,
+                  "subtotal": 10000
+                },
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 7,
+                  "premio_unit": 3500,
+                  "subtotal": 24500
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 49,
+                  "premio_unit": 1000,
+                  "subtotal": 49000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -416500,
+              "roi": 16.7
+            }
+          },
+          "mes": {
+            "top": [
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  7,
+                  8,
+                  10,
+                  12,
+                  14,
+                  15,
+                  19,
+                  20,
+                  21,
+                  23,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 647311,
+                "diff_rank": -136000
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  10,
+                  14,
+                  16,
+                  17,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25
+                ],
+                "aciertos": 11,
+                "rank_combo": 488480,
+                "diff_rank": 22831
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  3,
+                  5,
+                  7,
+                  10,
+                  11,
+                  12,
+                  16,
+                  18,
+                  19,
+                  21,
+                  23,
+                  24
+                ],
+                "aciertos": 11,
+                "rank_combo": 483864,
+                "diff_rank": 27447
+              }
+            ],
+            "suggested": [
+              {
+                "combo": [
+                  2,
+                  3,
+                  5,
+                  7,
+                  8,
+                  9,
+                  12,
+                  14,
+                  15,
+                  17,
+                  20,
+                  22,
+                  23,
+                  24
+                ],
+                "aciertos": 8,
+                "rank_combo": 2952217,
+                "diff_rank": -2440906
+              },
+              {
+                "combo": [
+                  1,
+                  3,
+                  4,
+                  5,
+                  6,
+                  10,
+                  12,
+                  13,
+                  14,
+                  16,
+                  18,
+                  19,
+                  21,
+                  24
+                ],
+                "aciertos": 10,
+                "rank_combo": 1436722,
+                "diff_rank": -925411
+              },
+              {
+                "combo": [
+                  1,
+                  2,
+                  4,
+                  6,
+                  7,
+                  8,
+                  11,
+                  13,
+                  15,
+                  18,
+                  21,
+                  22,
+                  23,
+                  25
+                ],
+                "aciertos": 6,
+                "rank_combo": 910469,
+                "diff_rank": -399158
+              }
+            ],
+            "retorno": {
+              "disponible": true,
+              "ganado": 77000,
+              "cartones": 500,
+              "premiados": 47,
+              "por_categoria": [
+                {
+                  "aciertos": 11,
+                  "comodin": false,
+                  "cartones": 12,
+                  "premio_unit": 3500,
+                  "subtotal": 42000
+                },
+                {
+                  "aciertos": 10,
+                  "comodin": false,
+                  "cartones": 35,
+                  "premio_unit": 1000,
+                  "subtotal": 35000
+                }
+              ],
+              "valor_carton": 1000,
+              "costo": 500000,
+              "neto": -423000,
+              "roi": 15.4
+            }
+          }
+        }
+      },
+      {
         "sorteo": 3317,
         "fecha": "2026-12-11",
         "resultado": [

@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-12 19:17",
+  "updated": "2026-12-14 20:26",
   "kino": {
-    "proximo_sorteo": "13 de diciembre 2026",
-    "pozo_total": "6.750",
+    "proximo_sorteo": "16 de diciembre 2026",
+    "pozo_total": "4.850",
     "variantes": [
       {
         "nombre": "Kino",
-        "pozo_str": "2.100",
-        "millones": 2100
+        "pozo_str": "140",
+        "millones": 140
       },
       {
         "nombre": "ReKino",
-        "pozo_str": "860",
-        "millones": 860
+        "pozo_str": "890",
+        "millones": 890
       },
       {
         "nombre": "RequeteKino",
-        "pozo_str": "510",
-        "millones": 510
+        "pozo_str": "540",
+        "millones": 540
       }
     ]
   },
